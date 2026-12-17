@@ -23,6 +23,10 @@ window.GALLERY = [
     ar: "هذه الصور توضيحية لنتائج علاج نموذجية، وليست صوراً لمرضى هذه العيادة."
   };
 
+  // The Arabic route lives one level down (/ar/), so the repo-root paths above
+  // need a ../ prefix there.
+  var BASE = /\/ar\//.test(window.location.pathname) ? "../" : "";
+
   window.mountBeforeAfter = function (container) {
     var pairs = window.GALLERY || [];
     if (!container || !pairs.length) return false;
@@ -38,7 +42,7 @@ window.GALLERY = [
         var cell = document.createElement("div");
         cell.className = "case-cell";
         var img = document.createElement("img");
-        img.src = pair[stage];
+        img.src = BASE + pair[stage];
         img.width = 1200;
         img.height = 900;
         img.alt =
