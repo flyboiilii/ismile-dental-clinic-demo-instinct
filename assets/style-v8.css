@@ -613,3 +613,17 @@ html[lang="ar"] .topic p { font-size: 1rem; line-height: 1.8; }
 
 /* Arabic-Indic numerals must not split across a line */
 .nw { white-space: nowrap; }
+
+/* ---------- the record: review topics as proportions ---------- */
+.section--record { background: var(--paper-2); }
+.bars { display: grid; gap: 0.7rem; margin: clamp(1.4rem, 3vw, 2rem) 0 0; max-width: 44rem; }
+.bar { display: grid; grid-template-columns: minmax(8.5rem, 11rem) 1fr 2.6rem; align-items: center; gap: 0.9rem; }
+.bar__label { font-size: 0.92rem; color: var(--ink-2); }
+.bar__track { height: 0.5rem; background: rgba(16, 20, 24, 0.08); border-radius: 999px; overflow: hidden; }
+.bar__fill { display: block; height: 100%; background: var(--blue); border-radius: 999px; }
+.bar__n { font-variant-numeric: tabular-nums; font-size: 0.9rem; color: var(--ink); text-align: end; }
+html[dir="rtl"] .bar__n { text-align: start; }
+@media (max-width: 560px) {
+  .bar { grid-template-columns: 1fr auto; row-gap: 0.35rem; }
+  .bar__track { grid-column: 1 / -1; order: 3; }
+}
