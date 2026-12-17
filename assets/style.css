@@ -493,12 +493,26 @@ html[dir="rtl"] .pull { border-radius: var(--r) 0 0 var(--r); }
 /* ---------- before/after slot ---------- */
 
 .cases { margin-top: 2rem; }
-.cases__grid {
-  display: grid;
-  gap: clamp(0.8rem, 1.8vw, 1.3rem);
-  grid-template-columns: 1fr;
+
+/* before/after gallery — the shared component's three rules */
+.case-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem; margin-top: 2.5rem; }
+.case-pair { border-radius: 18px; overflow: hidden; background: var(--line); display: grid; gap: 2px; }
+.case-cell { position: relative; background: #fff; }
+.case-cell img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.case-cell figcaption {
+  position: absolute;
+  inset-inline-start: 0.55rem;
+  bottom: 0.55rem;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(12, 14, 18, 0.62);
+  color: #fff;
+  font-size: 0.68rem;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
 }
-@media (min-width: 44rem) { .cases__grid { grid-template-columns: repeat(3, 1fr); } }
+.case-note { margin-top: 1.15rem; font-size: 0.82rem; line-height: 1.6; color: var(--muted); max-width: 56ch; }
+
 
 /* ---------- reveal ---------- */
 

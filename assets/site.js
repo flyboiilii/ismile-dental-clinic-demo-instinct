@@ -9,8 +9,8 @@
   var html = document.documentElement;
 
   /* ---------- loader ---------- */
-  var MIN_VISIBLE = 380;
-  var MAX_VISIBLE = 1500;
+  var MIN_VISIBLE = 260;
+  var MAX_VISIBLE = 900;
   var started = Date.now();
   var done = false;
 
@@ -78,8 +78,8 @@
   var casesSection = document.getElementById("illustrations");
   if (slot && typeof window.mountBeforeAfter === "function") {
     try {
-      window.mountBeforeAfter(slot);
-      if (casesSection) casesSection.hidden = false;
+      var mounted = window.mountBeforeAfter(slot);
+      if (mounted && casesSection) casesSection.hidden = false;
     } catch (err) {
       /* leave the slot hidden if the component throws */
     }
