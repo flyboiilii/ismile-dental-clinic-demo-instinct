@@ -105,9 +105,12 @@ a { color: inherit; }
   display: grid;
   place-items: center;
   background: var(--paper);
-  transition: opacity 0.45s ease, visibility 0.45s ease;
+  /* the mark goes first, then the paper: at no point does the wordmark sit
+     over legible page text at partial opacity */
+  transition: opacity 0.4s ease 0.14s, visibility 0s linear 0.56s;
 }
-.loader__inner { text-align: center; }
+.loader__inner { text-align: center; transition: opacity 0.12s ease; }
+html.is-loaded .loader__inner { opacity: 0; }
 .loader__mark {
   display: block;
   font-family: var(--serif);

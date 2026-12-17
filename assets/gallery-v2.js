@@ -5,13 +5,16 @@
    Pairs are added here exactly as they are added to site.json's "gallery" array
    in the shared Next tree: paths relative to the repo root, no base path.
 
-   The shared image set (public/ba/case-01-before.webp … case-06-after.webp) has
-   not been published to the shared trees yet. Until the twelve files are copied
-   into this repo's ba/ folder and listed below, the section stays hidden rather
-   than showing a placeholder that pretends to be results. */
+   The twelve approved files live in ba/. Case 3 and case 4 keep their v2 suffix
+   because the CDN caches by path and overwriting would leave the old bytes live. */
 
 window.GALLERY = [
-  /* { before: "ba/case-01-before.webp", after: "ba/case-01-after.webp" }, */
+  { before: "ba/case-01-before.webp", after: "ba/case-01-after.webp" },
+  { before: "ba/case-02-before.webp", after: "ba/case-02-after.webp" },
+  { before: "ba/case-03v2-before.webp", after: "ba/case-03v2-after.webp" },
+  { before: "ba/case-04v2-before.webp", after: "ba/case-04v2-after.webp" },
+  { before: "ba/case-05-before.webp", after: "ba/case-05-after.webp" },
+  { before: "ba/case-06-before.webp", after: "ba/case-06-after.webp" }
 ];
 
 (function () {
