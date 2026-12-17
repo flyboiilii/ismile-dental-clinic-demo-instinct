@@ -501,7 +501,7 @@ html[dir="rtl"] .pull { border-radius: var(--r) 0 0 var(--r); }
 .case-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem; margin-top: 2.5rem; }
 .case-pair { border-radius: 18px; overflow: hidden; background: var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
 .case-cell { position: relative; background: #fff; }
-.case-cell img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.case-cell img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
 .case-cell figcaption {
   position: absolute;
   inset-inline-start: 0.55rem;
