@@ -600,3 +600,11 @@ bdi { unicode-bidi: isolate; }
   }
   [data-reveal], [data-reveal].is-armed { opacity: 1 !important; transform: none !important; }
 }
+
+/* Reviews-as-spine topics: Google's grouped topics with their counts. */
+.topics { margin-top: 2rem; }
+.topic h3 { font-family: var(--sans); font-size: 0.95rem; font-weight: 600; letter-spacing: 0.01em; margin: 0 0 0.5rem; display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; }
+.topic__n { font-family: var(--serif); font-size: 1.35rem; font-weight: 400; color: var(--blue); }
+.topic p { margin: 0; font-size: 0.92rem; line-height: 1.65; color: var(--muted); }
+html[lang="ar"] .topic h3 { font-family: "Amiri", var(--serif); font-size: 1.05rem; }
+html[lang="ar"] .topic p { font-size: 1rem; line-height: 1.8; }
